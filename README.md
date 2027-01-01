@@ -24,7 +24,7 @@ My first major coding adventure was [**ICS Game Arcade**](https://github.com/kat
 | [Document_RAG](https://github.com/kathanCodes/Document_RAG) | Ask questions about your own PDFs: retrieval-augmented generation with per-session FAISS indexes | FastAPI · FAISS · Groq · Next.js | [app](https://kathan-docuquery.vercel.app) |
 | [ShortestPathVisualizer](https://github.com/kathanCodes/ShortestPathVisualizer) | Dijkstra, A* and bidirectional search on real OpenStreetMap roads | FastAPI · osmnx · Leaflet | [app](https://shortest-path-visualizer-kkwx.onrender.com) |
 | [GoogleMaps_Prototype](https://github.com/kathanCodes/GoogleMaps_Prototype) | RouteX: a route planner on OSRM, from my DSA project | Flask · OSRM · Leaflet | [app](https://routex-gps-prototype.onrender.com) |
-| [Wizinaries_CV_Project](https://github.com/kathanCodes/Wizinaries_CV_Project) | Air Canvas: draw in the air with hand tracking; classical vs deep vision pipelines | OpenCV · MediaPipe · JS | |
+| [Wizinaries_CV_Project](https://github.com/kathanCodes/Wizinaries_CV_Project) | Air Canvas: draw in the air with hand tracking; classical vs deep vision pipelines | OpenCV · MediaPipe · JS | [demo](https://air-canvas-demo-alpha.vercel.app) |
 | [NLU_Project_Word2Vec](https://github.com/kathanCodes/NLU_Project_Word2Vec) | Word2Vec from scratch plus character-level name generation, with leakage analysis | PyTorch · gensim | |
 | [DeepLearningProjects](https://github.com/kathanCodes/DeepLearningProjects) | Age classification, with a dataset audit that found a gender shortcut | PyTorch · CLIP | |
 | [SPEECH_UNDERSTANDING_ASSIGNMENT_2](https://github.com/kathanCodes/SPEECH_UNDERSTANDING_ASSIGNMENT_2) | Code-switched speech pipeline for a low-resource language | Whisper · NumPy | |
