@@ -21,10 +21,12 @@ My first major coding adventure was [**ICS Game Arcade**](https://github.com/kat
 
 | Project | What it is | Stack | Live |
 |---|---|---|---|
+| [SpeechUnderstanding_TransVoice-LRL](https://github.com/kathanCodes/SpeechUnderstanding_TransVoice-LRL) | Speech translation between Hindi, Assamese and Odia that keeps the speaker's voice | PyTorch · NumPy · CTranslate2 | [demo](https://kathan-transvoice.vercel.app) |
+| [ML_project_strokePrediction](https://github.com/kathanCodes/ML_project_strokePrediction) | Ten-year stroke risk: survival analysis from scratch on 22,954 people of a health survey | NumPy · SciPy · JS | [demo](https://kathan-stroke-risk.vercel.app) |
 | [Document_RAG](https://github.com/kathanCodes/Document_RAG) | Ask questions about your own PDFs: retrieval-augmented generation with per-session FAISS indexes | FastAPI · FAISS · Groq · Next.js | [app](https://kathan-docuquery.vercel.app) |
 | [ShortestPathVisualizer](https://github.com/kathanCodes/ShortestPathVisualizer) | Dijkstra, A* and bidirectional search on real OpenStreetMap roads | FastAPI · osmnx · Leaflet | [app](https://shortest-path-visualizer-kkwx.onrender.com) |
 | [GoogleMaps_Prototype](https://github.com/kathanCodes/GoogleMaps_Prototype) | RouteX: a route planner on OSRM, from my DSA project | Flask · OSRM · Leaflet | [app](https://routex-gps-prototype.onrender.com) |
-| [Wizinaries_CV_Project](https://github.com/kathanCodes/Wizinaries_CV_Project) | Air Canvas: draw in the air with hand tracking; classical vs deep vision pipelines | OpenCV · MediaPipe · JS | [demo](https://air-canvas-demo-alpha.vercel.app) |
+| [Wizinaries_CV_Project](https://github.com/kathanCodes/Wizinaries_CV_Project) | Air Canvas: draw in the air with hand tracking; classical vs deep vision pipelines | OpenCV · MediaPipe · JS | [demo](https://kathan-air-canvas.vercel.app) |
 | [NLU_Project_Word2Vec](https://github.com/kathanCodes/NLU_Project_Word2Vec) | Word2Vec from scratch plus character-level name generation, with leakage analysis | PyTorch · gensim | |
 | [DeepLearningProjects](https://github.com/kathanCodes/DeepLearningProjects) | Age classification, with a dataset audit that found a gender shortcut | PyTorch · CLIP | |
 | [SPEECH_UNDERSTANDING_ASSIGNMENT_2](https://github.com/kathanCodes/SPEECH_UNDERSTANDING_ASSIGNMENT_2) | Code-switched speech pipeline for a low-resource language | Whisper · NumPy | |
@@ -32,7 +34,8 @@ My first major coding adventure was [**ICS Game Arcade**](https://github.com/kat
 | [ICS_Game_Arcade](https://github.com/kathanCodes/ICS_Game_Arcade) | Snake, Maze and 2048 with SQLite high scores | C++17 · SFML 3 · CMake | |
 | [neetcode-submissions](https://github.com/kathanCodes/neetcode-submissions) | 79 NeetCode solutions with a test harness and an auto-generated index | Python · C++ | |
 | [Portfolio_Webpage](https://github.com/kathanCodes/Portfolio_Webpage) | My portfolio site | React · Vite | [site](https://kathan-portfolio-six.vercel.app) |
-| Web templates | [Bombay Perfume](https://github.com/kathanCodes/bombayPerfumeProject) · [Law firm](https://github.com/kathanCodes/LawFirm_Template_1) · [HFT](https://github.com/kathanCodes/HFT_Template_1) · [Gym 1](https://github.com/kathanCodes/GymTemplate1) · [Gym 2](https://github.com/kathanCodes/GymTemplate2) | Next.js · React · Tailwind | [perfume](https://bombay-perfume-project.vercel.app) · [law](https://law-firm-template-three.vercel.app) · [HFT](https://hft-template-six.vercel.app) · [gym](https://template-2-nu-snowy.vercel.app) |
+| [bombayPerfumeProject](https://github.com/kathanCodes/bombayPerfumeProject) | Concept shop for a perfume house, with orders through WhatsApp | Next.js · Tailwind | [site](https://bombay-perfume-project.vercel.app) |
+| [UI_templates-](https://github.com/kathanCodes/UI_templates-) | Four ready-to-use websites | React · Tailwind | [law](https://kathan-law-firm.vercel.app) · [HFT](https://kathan-apexflow.vercel.app) · [gym 1](https://kathan-forge-gym.vercel.app) · [gym 2](https://kathan-kinetic-gym.vercel.app) |
 
 Every project has a `README`, a `SETUP.md` (how to run it) and a `docs/REPORT.md` (design, issues found and fixed, testing).
 
